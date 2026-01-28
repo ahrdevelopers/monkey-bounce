@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with TexturePacker http://www.codeandweb.com/texturepacker-->
+<!-- $TexturePacker:SmartUpdate:da05090067cc0995fb2fe12789ce6c86:b3f2b0e140f3044c32b6a699e906a7a5:ba1201ad2da1ebf2763dd815923bcb50$ -->
+<TextureAtlas imagePath="Atlas0.png">
+    <SubTexture name="0b" x="2" y="755" width="44" height="55"/>
+    <SubTexture name="0ln" x="2" y="869" width="33" height="55"/>
+    <SubTexture name="1b" x="990" y="589" width="31" height="54"/>
+    <SubTexture name="1ln" x="766" y="383" width="18" height="54"/>
+    <SubTexture name="2b" x="48" y="755" width="44" height="54"/>
+    <SubTexture name="2ln" x="990" y="428" width="32" height="55"/>
+    <SubTexture name="3b" x="924" y="428" width="45" height="55"/>
+    <SubTexture name="3ln" x="990" y="645" width="31" height="53"/>
+    <SubTexture name="4b" x="786" y="413" width="47" height="54"/>
+    <SubTexture name="4ln" x="72" y="866" width="34" height="53"/>
+    <SubTexture name="5b" x="37" y="926" width="45" height="54"/>
+    <SubTexture name="5ln" x="990" y="700" width="31" height="53"/>
+    <SubTexture name="6b" x="2" y="637" width="44" height="55"/>
+    <SubTexture name="6ln" x="990" y="485" width="32" height="55"/>
+    <SubTexture name="7b" x="48" y="811" width="44" height="53"/>
+    <SubTexture name="7ln" x="84" y="921" width="29" height="53"/>
+    <SubTexture name="8b" x="2" y="694" width="44" height="55"/>
+    <SubTexture name="8ln" x="2" y="926" width="33" height="55"/>
+    <SubTexture name="9b" x="2" y="812" width="44" height="55"/>
+    <SubTexture name="9ln" x="37" y="869" width="33" height="55"/>
+    <SubTexture name="BE CAREFUL" x="504" y="320" width="260" height="68"/>
+    <SubTexture name="ChangeOvl-1-1-1" x="504" y="394" width="241" height="241" frameX="-5" frameY="-4" frameWidth="250" frameHeight="250"/>
+    <SubTexture name="DiamondImmg" x="925" y="359" width="80" height="67"/>
+    <SubTexture name="PercImg" x="789" y="371" width="61" height="40" frameX="-6" frameY="-16" frameWidth="73" frameHeight="68"/>
+    <SubTexture name="PlayBtnIG" x="790" y="105" width="133" height="131"/>
+    <SubTexture name="PlusImmg" x="37" y="982" width="41" height="40" frameX="-8" frameY="-23" frameWidth="57" frameHeight="78"/>
+    <SubTexture name="RasteredBM17-1" x="1008" y="302" width="6" height="19"/>
+    <SubTexture name="RasteredBM17" x="766" y="362" width="21" height="19"/>
+    <SubTexture name="RestartBtnIG" x="790" y="238" width="133" height="131"/>
+    <SubTexture name="cc9803e4" x="925" y="286" width="81" height="71"/>
+    <SubTexture name="changeOvl_2" x="747" y="490" width="241" height="241" frameX="-5" frameY="-4" frameWidth="250" frameHeight="250"/>
+    <SubTexture name="digitCoptic_0" x="883" y="421" width="39" height="39"/>
+    <SubTexture name="digitCoptic_1" x="766" y="320" width="21" height="40"/>
+    <SubTexture name="digitCoptic_2" x="94" y="806" width="38" height="44"/>
+    <SubTexture name="digitCoptic_3" x="111" y="976" width="34" height="45"/>
+    <SubTexture name="digitCoptic_4" x="108" y="852" width="33" height="41"/>
+    <SubTexture name="digitCoptic_5" x="990" y="542" width="32" height="45"/>
+    <SubTexture name="digitCoptic_6" x="747" y="439" width="37" height="49"/>
+    <SubTexture name="digitCoptic_7" x="133" y="755" width="36" height="43"/>
+    <SubTexture name="digitCoptic_8" x="2" y="983" width="33" height="39"/>
+    <SubTexture name="digitCoptic_9" x="94" y="755" width="37" height="49"/>
+    <SubTexture name="firework1" x="134" y="800" width="34" height="35" frameX="-1" frameY="-2" frameWidth="36" frameHeight="38"/>
+    <SubTexture name="firework2" x="115" y="895" width="30" height="30" frameX="-2" frameY="-4" frameWidth="36" frameHeight="38"/>
+    <SubTexture name="firework3" x="80" y="982" width="29" height="37" frameX="-3" frameY="-1" frameWidth="36" frameHeight="38"/>
+    <SubTexture name="firework4" x="134" y="800" width="34" height="35" frameX="-1" frameY="-2" frameWidth="36" frameHeight="38"/>
+    <SubTexture name="firework5" x="115" y="895" width="30" height="30" frameX="-2" frameY="-4" frameWidth="36" frameHeight="38"/>
+    <SubTexture name="firework6" x="80" y="982" width="29" height="37" frameX="-3" frameY="-1" frameWidth="36" frameHeight="38"/>
+    <SubTexture name="inv" x="1021" y="105" width="1" height="1" frameX="0" frameY="0" frameWidth="153" frameHeight="91"/>
+    <SubTexture name="logo" x="2" y="320" width="500" height="295"/>
+    <SubTexture name="logo_mb" x="2" y="2" width="786" height="316"/>
+    <SubTexture name="sound_off" x="925" y="105" width="94" height="94"/>
+    <SubTexture name="sound_on" x="925" y="201" width="93" height="83"/>
+    <SubTexture name="xNum" x="852" y="371" width="51" height="48" frameX="-2" frameY="-6" frameWidth="54" frameHeight="73"/>
+    <SubTexture name="Растровое изображение 11-1-1" x="790" y="2" width="232" height="101"/>
+    <SubTexture name="Растровое изображение 12-1" x="1008" y="286" width="14" height="14"/>
+    <SubTexture name="Растровое изображение 13" x="504" y="390" width="242" height="2"/>
+    <SubTexture name="Растровое изображение 14" x="835" y="428" width="46" height="60" frameX="-1" frameY="-1" frameWidth="48" frameHeight="63"/>
+</TextureAtlas>

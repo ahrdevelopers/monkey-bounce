@@ -1,0 +1,54 @@
+<!-- 1762855065426 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="./patch/_cloner-v3-34.js"></script>
+<script src="./patch/_cloner-monitor-v1-7.js?/famobi=ubg911/monkey-bounce/"></script>
+<script src="./patch/famobi/_cloner.js"></script>
+
+
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="chrome=1, IE=edge">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+	<title>Monkey Bounce</title>
+
+	<script>
+		window.addEventListener ("touchmove", function (event) { event.preventDefault (); }, false);
+	</script>
+
+	<style>
+		html,body { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+		#openfl-content { background: #000000; width: 100%; height: 100%; }
+	</style>
+
+	<script>
+		window.famobi_gameID = "monkey-bounce";
+		window.famobi_gameJS = ['js/all.js',
+			function() {
+
+				window.famobi.showInterstitialAd = function() {
+					return new Promise(function(resolve, reject) {
+					    resolve();
+					});
+				};
+
+				// start the game
+				lime.embed ("openfl-content", 0, 0, "E4631D");
+			}
+		];
+		(function (document, url, fgJS, firstJS) {
+			fgJS = document.createElement('script');
+			firstJS = document.getElementsByTagName('script')[0];
+			fgJS.src = url + encodeURIComponent(document.location.href);
+			firstJS.parentNode.insertBefore(fgJS, firstJS);
+		})(document, './patch/famobi/html5games/gameapi/v1.js?/html5games/gameapi/v1.js?e=');
+	</script>
+</head>
+<body style= "margin: 0px; padding: 0px; overflow: hidden;">
+
+	<div id="openfl-content"></div>
+
+</body>
+</html>
